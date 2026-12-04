@@ -3,13 +3,18 @@
        xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
        x:Class="iSing.Views.LibraryShell"
        FlyoutBehavior="Disabled"
-       Shell.TabBarForegroundColor="{StaticResource Brand}"
-       Shell.TabBarTitleColor="{StaticResource Brand}"
+       
+    
+       Shell.TabBarForegroundColor="{AppThemeBinding Light={StaticResource Brand}, Dark={StaticResource White}}"
+       Shell.TabBarTitleColor="{AppThemeBinding Light={StaticResource Brand}, Dark={StaticResource White}}"
        Shell.ForegroundColor="{AppThemeBinding Light={StaticResource TextColorLight}, Dark={StaticResource White}}"
        Shell.TitleColor="{AppThemeBinding Light={StaticResource TextColorLight}, Dark={StaticResource White}}"
        Shell.TabBarBackgroundColor="{AppThemeBinding Light={StaticResource PageBackgroundLight}, Dark={StaticResource PageBackgroundDark}}"
        Shell.BackgroundColor="{AppThemeBinding Light={StaticResource PageBackgroundLight}, Dark={StaticResource PageBackgroundDark}}">
 
+    <!--Shell.TabBarForegroundColor="{StaticResource Brand}"
+    Shell.TabBarTitleColor="{StaticResource Brand}"-->
+    
     <TabBar>
         <Tab Title="Start" Icon="home.png">
             <ShellContent x:Name="HomeContent" Title="Start" />
